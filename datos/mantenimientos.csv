@@ -1,0 +1,66 @@
+id,celula_id,fecha,tipo,descripcion,horas,coste_eur
+1,1,2026-01-03,Preventivo,Copia de seguridad de programas y revisión del PLC,3,331.33
+2,2,2026-01-03,Preventivo,Revisión neumática y de seguridad,4,257.64
+3,3,2026-01-03,Preventivo,"Revisión de robot: holguras, cables y engrase",3,260.29
+4,4,2026-01-03,Preventivo,"Revisión de robot: holguras, cables y engrase",6,474.92
+5,5,2026-01-03,Preventivo,Limpieza y revisión general,4,293.86
+6,6,2026-01-03,Preventivo,"Revisión de robot: holguras, cables y engrase",3,261.95
+7,1,2026-02-07,Preventivo,"Revisión de robot: holguras, cables y engrase",4,286.57
+8,2,2026-02-07,Preventivo,Limpieza y revisión general,4,267.29
+9,3,2026-02-07,Preventivo,"Revisión de robot: holguras, cables y engrase",4,249.58
+10,4,2026-02-07,Preventivo,"Revisión de robot: holguras, cables y engrase",3,256.53
+11,5,2026-02-07,Preventivo,Limpieza y revisión general,6,528.37
+12,6,2026-02-07,Preventivo,Copia de seguridad de programas y revisión del PLC,4,255.68
+13,1,2026-03-07,Preventivo,Copia de seguridad de programas y revisión del PLC,3,359.87
+14,3,2026-03-07,Preventivo,Copia de seguridad de programas y revisión del PLC,3,219.89
+15,4,2026-03-07,Preventivo,Limpieza y revisión general,6,510.02
+16,5,2026-03-07,Preventivo,Revisión neumática y de seguridad,3,207.7
+17,6,2026-03-07,Preventivo,"Revisión de robot: holguras, cables y engrase",3,228.71
+18,1,2026-04-04,Preventivo,"Revisión de robot: holguras, cables y engrase",3,274.68
+19,3,2026-04-04,Preventivo,Limpieza y revisión general,4,331.36
+20,4,2026-04-04,Preventivo,Revisión neumática y de seguridad,3,333.53
+21,5,2026-04-04,Preventivo,"Revisión de robot: holguras, cables y engrase",3,249.8
+22,6,2026-04-04,Preventivo,Copia de seguridad de programas y revisión del PLC,6,504.25
+23,1,2026-05-02,Preventivo,Copia de seguridad de programas y revisión del PLC,3,364.23
+24,3,2026-05-02,Preventivo,Revisión neumática y de seguridad,4,405.53
+25,4,2026-05-02,Preventivo,"Revisión de robot: holguras, cables y engrase",6,478.27
+26,5,2026-05-02,Preventivo,Copia de seguridad de programas y revisión del PLC,3,300.6
+27,6,2026-05-02,Preventivo,Revisión neumática y de seguridad,6,387.16
+28,5,2026-05-04,Correctivo,Recalibración de la cámara 2 tras el cambio de iluminación,5,640.0
+29,1,2026-06-06,Preventivo,Copia de seguridad de programas y revisión del PLC,6,424.86
+30,2,2026-06-06,Preventivo,Revisión neumática y de seguridad,6,509.22
+31,3,2026-06-06,Preventivo,Revisión neumática y de seguridad,6,502.48
+32,4,2026-06-06,Preventivo,"Revisión de robot: holguras, cables y engrase",6,380.98
+33,5,2026-06-06,Preventivo,Revisión neumática y de seguridad,3,372.62
+34,6,2026-06-06,Preventivo,Revisión neumática y de seguridad,3,298.49
+35,2,2026-06-16,Correctivo,Sustitución del reductor del eje 2 del robot y recalibrado de referencias,14,9850.0
+36,1,2026-07-04,Preventivo,Revisión neumática y de seguridad,6,354.08
+37,2,2026-07-04,Preventivo,Limpieza y revisión general,6,484.33
+38,3,2026-07-04,Preventivo,Limpieza y revisión general,6,514.07
+39,4,2026-07-04,Preventivo,"Revisión de robot: holguras, cables y engrase",6,441.31
+40,5,2026-07-04,Preventivo,Limpieza y revisión general,6,356.48
+41,6,2026-07-04,Preventivo,"Revisión de robot: holguras, cables y engrase",3,373.51
+42,1,2026-08-01,Preventivo,Limpieza y revisión general,6,496.31
+43,2,2026-08-01,Preventivo,Copia de seguridad de programas y revisión del PLC,6,370.57
+44,3,2026-08-01,Preventivo,Limpieza y revisión general,6,449.05
+45,4,2026-08-01,Preventivo,Copia de seguridad de programas y revisión del PLC,3,220.31
+46,5,2026-08-01,Preventivo,Revisión neumática y de seguridad,4,415.61
+47,6,2026-08-01,Preventivo,Revisión neumática y de seguridad,3,318.88
+48,1,2026-09-05,Preventivo,Limpieza y revisión general,6,352.73
+49,2,2026-09-05,Preventivo,Revisión neumática y de seguridad,3,324.71
+50,3,2026-09-05,Preventivo,Limpieza y revisión general,3,374.99
+51,4,2026-09-05,Preventivo,Copia de seguridad de programas y revisión del PLC,6,507.85
+52,5,2026-09-05,Preventivo,Revisión neumática y de seguridad,6,458.36
+53,6,2026-09-05,Preventivo,Copia de seguridad de programas y revisión del PLC,6,487.34
+54,1,2026-10-03,Preventivo,Revisión neumática y de seguridad,3,217.09
+55,2,2026-10-03,Preventivo,Limpieza y revisión general,3,272.6
+56,3,2026-10-03,Preventivo,Limpieza y revisión general,4,274.26
+57,4,2026-10-03,Preventivo,Revisión neumática y de seguridad,4,263.92
+58,5,2026-10-03,Preventivo,"Revisión de robot: holguras, cables y engrase",4,248.55
+59,6,2026-10-03,Preventivo,Limpieza y revisión general,3,287.32
+60,1,2026-11-07,Preventivo,Revisión neumática y de seguridad,6,391.0
+61,2,2026-11-07,Preventivo,Limpieza y revisión general,3,215.6
+62,3,2026-11-07,Preventivo,"Revisión de robot: holguras, cables y engrase",6,419.48
+63,4,2026-11-07,Preventivo,Revisión neumática y de seguridad,6,382.67
+64,5,2026-11-07,Preventivo,"Revisión de robot: holguras, cables y engrase",4,378.56
+65,6,2026-11-07,Preventivo,Copia de seguridad de programas y revisión del PLC,4,276.33

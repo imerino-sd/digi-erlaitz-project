@@ -1,0 +1,13 @@
+id,referencia,descripcion,cliente_id,celula_id,tiempo_ciclo_objetivo_s,precio_unitario_eur,coste_material_eur
+1,EZ-2101,Soporte de motor soldado,1,1,96,14.2,5.1
+2,EZ-2102,Travesaño trasero soldado,2,1,132,22.5,9.4
+3,EZ-2201,Brazo de suspensión (soldadura por puntos),4,2,58,11.8,4.6
+4,EZ-2202,Refuerzo de pilar B,1,2,44,7.9,3.2
+5,EZ-2301,Conjunto bisagra de portón,3,3,38,6.4,2.1
+6,EZ-2302,Módulo soporte de batería (atornillado),3,3,64,18.9,7.8
+7,EZ-2401,Mangueta mecanizada,4,4,145,31.0,11.5
+8,EZ-2402,Brida de transmisión,2,4,88,12.6,4.3
+9,EZ-2501,Control 100 % brazo de suspensión,4,5,9,0.45,0.0
+10,EZ-2502,Control 100 % conjunto bisagra,3,5,7,0.35,0.0
+11,EZ-2601,Paletizado de cajas de soportes,1,6,14,0.3,0.0
+12,EZ-2602,Paletizado de cajas de brazos,4,6,12,0.3,0.0

@@ -1,0 +1,7 @@
+id,codigo,nombre,tipo,robot,control,anio_instalacion,potencia_kw
+1,C-SOLD-01,Célula de soldadura MIG robotizada,Soldadura,2 robots articulados 6 ejes (carga 12 kg) + posicionador,"PLC gama alta + HMI 12""",2018,28
+2,C-SOLD-02,Célula de soldadura por puntos,Soldadura,Robot articulado 6 ejes (carga 210 kg) con pinza servo,"PLC gama alta + HMI 12""",2015,45
+3,C-ENS-01,Ensamblaje con robot colaborativo,Ensamblaje,Cobot 6 ejes (carga 10 kg) + atornillador,"PLC compacto + HMI 7""",2023,4
+4,C-MEC-01,Mecanizado con carga robotizada,Mecanizado,Robot articulado 6 ejes (carga 35 kg) + centro de mecanizado,PLC gama media + CNC,2020,22
+5,C-VIS-01,Inspección por visión artificial,Inspección,Robot SCARA + 2 cámaras industriales,PLC compacto + PC de visión,2022,3
+6,C-PAL-01,Paletizado robotizado de final de línea,Paletizado,Robot de paletizado 4 ejes (carga 180 kg),"PLC gama media + HMI 10""",2017,12
